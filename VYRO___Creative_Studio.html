@@ -1,0 +1,643 @@
+<!DOCTYPE html><html lang="en" dir="ltr" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Studio — VYRO</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="04fa411c37b6feba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'almost-black': '#09090D',
+        'deep-charcoal': '#15151D',
+        'purple-gray': '#20202C',
+        'electric-violet': '#8955FF',
+        'neon-purple': '#BB75FF',
+        'cyan-accent': '#62D9FF',
+        'main-text': '#F5F4FA',
+        'muted-gray': '#A4A2B2',
+        'surface': '#09090D',
+        'surface-container-low': '#15151D',
+        'surface-container': '#20202C',
+        'surface-container-high': '#2A2A38',
+        'on-surface': '#F5F4FA',
+        'on-surface-variant': '#A4A2B2',
+        'primary': '#6E34E3',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#23005C',
+        'on-primary-container': '#E9DDFF',
+        'secondary': '#BB75FF',
+        'on-secondary': '#2C0050',
+        'tertiary': '#62D9FF',
+        'on-tertiary': '#001F28',
+        'outline': '#46464F',
+        'outline-variant': '#2B2B38',
+        'success': '#11C28A',
+        'on-success': '#002114',
+        'warning': '#F9BD22',
+        'on-warning': '#261A00',
+        'error': '#FF5449',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Schibsted Grotesk"', 'sans-serif'],
+        'headline': ['"Schibsted Grotesk"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body, html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] p, html[dir="rtl"] span, html[dir="rtl"] a, html[dir="rtl"] button, html[dir="rtl"] input {
+      font-family: 'Vazirmatn', sans-serif !important;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- A. Compact Studio Top Navigation Bar -->
+    <header class="h-12 shrink-0 bg-surface-container-low border-b border-outline-variant px-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#20202C"></rect>
+            <path d="M8 9.5L16 23.5L24 9.5" stroke="#8955FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M12.5 9.5L16 15.8L19.5 9.5" stroke="#62D9FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">VYRO</span>
+        </a>
+        <span class="text-outline-variant" aria-hidden="true">/</span>
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface" data-i18n="projName">Kyoto Autumn Reel</span>
+          <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success/15 text-success font-label text-label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+            <span data-i18n="saved">Saved</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Center: AI Autopilot / AI Co-Pilot Mode Switcher -->
+      <div class="inline-flex items-center p-0.5 rounded bg-surface border border-outline-variant" role="tablist" aria-label="Working Mode">
+        <button type="button" role="tab" aria-selected="false" id="mode-autopilot" onclick="setMode(&#39;autopilot&#39;)" class="px-gutter-md py-1 rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer" data-i18n="modeAuto">AI Autopilot</button>
+        <button type="button" role="tab" aria-selected="true" id="mode-copilot" onclick="setMode(&#39;copilot&#39;)" class="px-gutter-md py-1 rounded-sm font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change cursor-pointer" data-i18n="modeCo">AI Co-Pilot</button>
+      </div>
+
+      <!-- Right: Undo/Redo, Language, Preview, Export, Settings -->
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" aria-label="Undo" class="w-8 h-8 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">undo</span>
+        </button>
+        <button type="button" aria-label="Redo" class="w-8 h-8 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">redo</span>
+        </button>
+
+        <div class="inline-flex items-center p-0.5 rounded bg-surface border border-outline-variant mx-1" role="group" aria-label="Language">
+          <button type="button" onclick="setLang(&#39;en&#39;)" id="lang-en" class="px-2 py-0.5 rounded-sm font-label text-label-sm bg-primary text-on-primary cursor-pointer">EN</button>
+          <button type="button" onclick="setLang(&#39;fa&#39;)" id="lang-fa" class="px-2 py-0.5 rounded-sm font-label text-label-sm text-on-surface-variant cursor-pointer">فا</button>
+        </div>
+
+        <a href="../project-preview/ProjectPreview.html" class="inline-flex items-center gap-1 px-gutter-md py-1.5 rounded bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-container-high font-label text-label-md transition-colors duration-state-change" data-i18n="btnPreview">Preview</a>
+        <a href="../project-preview/ProjectPreview.html" class="inline-flex items-center gap-1 px-gutter-md py-1.5 rounded bg-primary text-on-primary hover:bg-electric-violet font-label text-label-md transition-colors duration-state-change" data-i18n="btnExport">Export</a>
+        <a href="../settings/Settings.html" aria-label="Settings" class="w-8 h-8 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">settings</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Studio 4-Panel Body (Left Assets + Center Preview/Timeline + Right AI Agent) -->
+    <div class="flex-1 grid grid-cols-1 lg:grid-cols-12 min-h-[900px]">
+      <!-- B. Left Navigation & Asset Panel -->
+      <aside class="lg:col-span-2 bg-surface-container-low border-e border-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between px-gutter-xs pt-1">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface" data-i18n="assetsHeader">Project Assets</span>
+          <a href="../asset-library/AssetLibrary.html" aria-label="Upload asset" class="w-6 h-6 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">add</span>
+          </a>
+        </div>
+
+        <!-- Asset Categories -->
+        <nav class="flex flex-col gap-0.5 text-body-sm" aria-label="Asset Categories">
+          <button type="button" class="flex items-center justify-between px-gutter-sm py-1.5 rounded bg-surface-container text-on-surface font-label text-label-md cursor-pointer">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-secondary" aria-hidden="true">videocam</span><span data-i18n="catVideos">Videos</span></span>
+            <span class="font-mono text-label-sm text-on-surface-variant tabular-nums">6</span>
+          </button>
+          <button type="button" class="flex items-center justify-between px-gutter-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-md cursor-pointer">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-base" aria-hidden="true">image</span><span data-i18n="catImages">Images</span></span>
+            <span class="font-mono text-label-sm tabular-nums">12</span>
+          </button>
+          <button type="button" class="flex items-center justify-between px-gutter-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-md cursor-pointer">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-base" aria-hidden="true">audiotrack</span><span data-i18n="catAudio">Audio</span></span>
+            <span class="font-mono text-label-sm tabular-nums">4</span>
+          </button>
+          <button type="button" class="flex items-center justify-between px-gutter-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-md cursor-pointer">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-base" aria-hidden="true">auto_awesome</span><span data-i18n="catGen">Generated</span></span>
+            <span class="font-mono text-label-sm tabular-nums">3</span>
+          </button>
+          <button type="button" class="flex items-center justify-between px-gutter-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-md cursor-pointer">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-base" aria-hidden="true">blur_on</span><span data-i18n="catEffects">Effects</span></span>
+          </button>
+          <button type="button" class="flex items-center justify-between px-gutter-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-md cursor-pointer">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-base" aria-hidden="true">title</span><span data-i18n="catText">Text &amp; Titles</span></span>
+          </button>
+        </nav>
+
+        <!-- Media Bin Thumbnails -->
+        <div class="pt-gutter-sm border-t border-outline-variant flex flex-col gap-gutter-sm">
+          <div class="rounded bg-surface-container border border-secondary/60 overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgkSRpN3zoGPa4CovR7NImRCDGMuu8tFmkZNDGe4rTI_tBPWOQeviG3QwccpwhcaKLmIfyWhFh3IwD-DQToCzsgqoFhe2GoMGSgd2YYCBHgr5WC7nQx6rzoa9lUIYzG-bb2bXjw_yqdibOEUdgMLaY0ZgMDmW3ezkqYi-7f7Q7EfIQc1-vRZDzIMlN2QCieAgzcXlecWa7HMw8m-yKssB-mkHhj_Kfrsv8a25uz9J3p2p4cxK7gCdSHE0DOrB1" alt="Clip 01 Kyoto" class="w-full h-20 object-cover" data-stitch-original-src="3dc93c83dc6a2391===../../images/project_kyoto_travel.jpg">
+            <div class="px-2 py-1 flex items-center justify-between">
+              <span class="font-body text-body-sm text-on-surface truncate">A001_Kyoto_Dusk.mov</span>
+              <span class="font-mono text-label-sm text-tertiary tabular-nums">00:12</span>
+            </div>
+          </div>
+          <div class="rounded bg-surface-container border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7nv_w9QyaDGzSVsA-SYRyarHE1H6G9s5vkWNgjO9H7yj-JhpTWSl-iH31ni1wb_WQp7TpLmP2TE6goK43crJvxxulGoOWEMXNIqbXmW1HqFCXRhnwfeOixWksA1nGR5DCwl_d5wN-AWDGyyCfg-eynfxD90s9heUP26XLNvvsQT2DEGBL1kyr9qF0COm_c-OU6BM238-xLQLCkZ5hveWlgiNtXhNwMQ8WQTH4-nb5QHZygHEmvOjXqhCDWI8ds12HJg" alt="Clip 02 Canyon" class="w-full h-20 object-cover" data-stitch-original-src="2da01ed83eed220a===../../images/project_desert_shortfilm.jpg">
+            <div class="px-2 py-1 flex items-center justify-between">
+              <span class="font-body text-body-sm text-on-surface truncate">A004_Lantern_Walk.mov</span>
+              <span class="font-mono text-label-sm text-on-surface-variant tabular-nums">00:08</span>
+            </div>
+          </div>
+          <div class="rounded bg-surface-container border border-outline-variant p-2 flex items-center gap-2">
+            <span class="material-symbols-outlined text-tertiary text-lg" aria-hidden="true">graphic_eq</span>
+            <div class="min-w-0 flex-1">
+              <span class="font-body text-body-sm text-on-surface block truncate">Koto_Ambient_Stem.wav</span>
+              <span class="font-mono text-label-sm text-on-surface-variant tabular-nums">00:34 · -14 LUFS</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Center Column: C. Preview Canvas + D. Multi-Track Timeline -->
+      <div class="lg:col-span-6 flex flex-col border-e border-outline-variant bg-surface">
+        <!-- C. Central Preview Canvas -->
+        <section class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant font-mono text-label-sm text-on-surface">16:9</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant font-mono text-label-sm text-on-surface-variant">4K Proxy</span>
+            </div>
+            <button type="button" id="ba-btn" onclick="toggleBeforeAfter()" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-sm cursor-pointer">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">compare</span>
+              <span data-i18n="btnCompare">Before / After</span>
+            </button>
+          </div>
+
+          <div class="relative rounded-md overflow-hidden bg-surface-container-low border border-outline-variant flex-1 min-h-[320px] flex items-center justify-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgkSRpN3zoGPa4CovR7NImRCDGMuu8tFmkZNDGe4rTI_tBPWOQeviG3QwccpwhcaKLmIfyWhFh3IwD-DQToCzsgqoFhe2GoMGSgd2YYCBHgr5WC7nQx6rzoa9lUIYzG-bb2bXjw_yqdibOEUdgMLaY0ZgMDmW3ezkqYi-7f7Q7EfIQc1-vRZDzIMlN2QCieAgzcXlecWa7HMw8m-yKssB-mkHhj_Kfrsv8a25uz9J3p2p4cxK7gCdSHE0DOrB1" alt="Active sequence preview" class="w-full h-[360px] object-cover" data-stitch-original-src="3dc93c83dc6a2391===../../images/project_kyoto_travel.jpg">
+            <!-- Subtle Before/After Split Indicator -->
+            <div id="ba-line" hidden class="absolute inset-y-0 left-1/2 w-0.5 bg-tertiary flex items-center justify-center">
+              <span class="px-2 py-0.5 rounded-full bg-surface text-tertiary font-label text-label-sm border border-tertiary">LUT</span>
+            </div>
+            <!-- Title Overlay Preview -->
+            <div class="absolute bottom-6 inset-x-0 text-center pointer-events-none">
+              <span class="font-display text-headline-md text-on-surface tracking-widest uppercase">KYOTO · AUTUMN</span>
+            </div>
+          </div>
+
+          <!-- Transport Controls -->
+          <div class="flex items-center justify-between px-gutter-sm py-1.5 rounded bg-surface-container-low border border-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-mono text-mono-md text-tertiary tabular-nums">00:00:12:08</span>
+              <span class="font-mono text-label-sm text-on-surface-variant tabular-nums">/ 00:00:30:00</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" aria-label="Previous cut" class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">skip_previous</span>
+              </button>
+              <button type="button" aria-label="Play or Pause" class="w-9 h-9 rounded-full bg-primary text-on-primary hover:bg-electric-violet flex items-center justify-center cursor-pointer">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">play_arrow</span>
+              </button>
+              <button type="button" aria-label="Next cut" class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">skip_next</span>
+              </button>
+            </div>
+            <button type="button" aria-label="Fullscreen preview" class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface cursor-pointer">
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">fullscreen</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- D. Multi-Track Timeline Workspace -->
+        <section class="border-t border-outline-variant bg-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface" data-i18n="timelineLabel">Timeline</span>
+              <span class="font-mono text-label-sm text-on-surface-variant tabular-nums">24 fps</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">zoom_out</span>
+              <div class="w-20 h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+                <div class="w-1/2 h-full bg-secondary rounded-full"></div>
+              </div>
+              <span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">zoom_in</span>
+            </div>
+          </div>
+
+          <!-- Ruler -->
+          <div class="grid grid-cols-12 gap-1 text-on-surface-variant font-mono text-label-sm tabular-nums pl-20 border-b border-outline-variant pb-1">
+            <span class="col-span-3">00:00</span>
+            <span class="col-span-3">00:10</span>
+            <span class="col-span-3">00:20</span>
+            <span class="col-span-3 text-end">00:30</span>
+          </div>
+
+          <!-- Tracks -->
+          <div class="relative flex flex-col gap-1.5">
+            <!-- Playhead -->
+            <div class="absolute top-0 bottom-0 left-[44%] w-0.5 bg-tertiary z-10 pointer-events-none" aria-hidden="true"></div>
+
+            <!-- Text Layer -->
+            <div class="flex items-center gap-2">
+              <span class="w-16 shrink-0 font-label text-label-sm text-on-surface-variant">T1 · Title</span>
+              <div class="flex-1 h-7 rounded-sm bg-surface border border-outline-variant p-0.5 flex items-center">
+                <div class="w-1/4 h-full rounded-sm bg-secondary/25 border border-secondary/60 px-2 flex items-center">
+                  <span class="font-label text-label-sm text-on-surface truncate">KYOTO · AUTUMN</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Effects / Color Layer -->
+            <div class="flex items-center gap-2">
+              <span class="w-16 shrink-0 font-label text-label-sm text-on-surface-variant">FX · Grade</span>
+              <div class="flex-1 h-7 rounded-sm bg-surface border border-outline-variant p-0.5 flex items-center">
+                <div class="w-full h-full rounded-sm bg-tertiary/15 border border-tertiary/50 px-2 flex items-center justify-between">
+                  <span class="font-label text-label-sm text-tertiary">Kodak 2383 Warm Film LUT</span>
+                  <span class="w-2 h-2 rotate-45 bg-tertiary" title="Keyframe"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Video Track -->
+            <div class="flex items-center gap-2">
+              <span class="w-16 shrink-0 font-label text-label-sm text-on-surface-variant">V1 · Video</span>
+              <div class="flex-1 h-10 rounded-sm bg-surface border border-outline-variant p-0.5 flex items-center gap-1">
+                <div class="w-1/3 h-full rounded-sm bg-primary/35 border border-electric-violet px-2 flex items-center">
+                  <span class="font-label text-label-sm text-on-surface truncate">A001_Kyoto_Dusk</span>
+                </div>
+                <div class="w-1/3 h-full rounded-sm bg-primary/35 border border-outline px-2 flex items-center">
+                  <span class="font-label text-label-sm text-on-surface truncate">A004_Lantern_Walk</span>
+                </div>
+                <div class="w-1/3 h-full rounded-sm bg-primary/35 border border-outline px-2 flex items-center">
+                  <span class="font-label text-label-sm text-on-surface truncate">A007_Pagoda_Mist</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Audio Track -->
+            <div class="flex items-center gap-2">
+              <span class="w-16 shrink-0 font-label text-label-sm text-on-surface-variant">A1 · Audio</span>
+              <div class="flex-1 h-8 rounded-sm bg-surface border border-outline-variant p-0.5 flex items-center">
+                <div class="w-full h-full rounded-sm bg-success/20 border border-success/50 px-2 flex items-center justify-between">
+                  <span class="font-label text-label-sm text-success truncate">Koto_Ambient_Stem.wav (-14 LUFS)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- E. AI Agent Workspace & Planning/Approval Interface -->
+      <aside class="lg:col-span-4 bg-surface-container-low p-gutter-md flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-md overflow-y-auto">
+          <!-- Agent Header -->
+          <div class="flex items-center justify-between pb-gutter-sm border-b border-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-8 h-8 rounded-full bg-primary-container border border-secondary/50 flex items-center justify-center">
+                <span class="material-symbols-outlined text-secondary text-lg" aria-hidden="true">auto_awesome</span>
+              </div>
+              <div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface" data-i18n="agentTitle">VYRO Creative Agent</h2>
+                <span id="agent-mode-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-tertiary" data-i18n="agentCoDesc">Co-Pilot Mode · Step-by-step approval</span>
+              </div>
+            </div>
+            <span class="px-2 py-0.5 rounded-full bg-warning/15 text-warning font-label text-label-sm" data-i18n="agentStatus">Awaiting Approval</span>
+          </div>
+
+          <!-- Conversation History -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="self-end max-w-[90%] rounded-md bg-primary-container border border-secondary/40 px-gutter-md py-gutter-sm">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-balance" data-i18n="userMsg">Turn this footage into a cinematic 30-second travel video.</p>
+            </div>
+
+            <div class="self-start max-w-[95%] rounded-md bg-surface-container border border-outline-variant px-gutter-md py-gutter-sm flex flex-col gap-gutter-xs">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface" data-i18n="agentMsg">I&#39;ve analyzed your creative direction and prepared an editing workflow.</p>
+            </div>
+          </div>
+
+          <!-- Dedicated AI Agent Planning & Approval Interface -->
+          <div class="rounded-md bg-surface border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface" data-i18n="planTitle">Proposed Editing Plan</span>
+              <span data-design-text-token="mono-md" class="font-mono text-label-sm text-on-surface-variant tabular-nums">4 / 6</span>
+            </div>
+
+            <!-- Plan Steps -->
+            <div class="flex flex-col gap-2">
+              <!-- Completed Step -->
+              <div class="p-2.5 rounded bg-surface-container-low border border-outline-variant flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                    <span class="font-label text-label-md text-on-surface" data-i18n="p1Title">Select strongest footage</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-0.5">V1 · 3 hero takes selected</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-success/15 text-success font-label text-label-sm shrink-0" data-i18n="stDone">Completed</span>
+              </div>
+
+              <!-- Completed Step -->
+              <div class="p-2.5 rounded bg-surface-container-low border border-outline-variant flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                    <span class="font-label text-label-md text-on-surface" data-i18n="p2Title">Apply cinematic color grading</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-0.5">FX · Kodak 2383 Warm LUT</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-success/15 text-success font-label text-label-sm shrink-0" data-i18n="stDone">Completed</span>
+              </div>
+
+              <!-- Awaiting Approval Step -->
+              <div class="p-2.5 rounded bg-surface-container border border-warning/50 flex flex-col gap-2">
+                <div class="flex items-start justify-between gap-2">
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-1.5">
+                      <span class="w-1.5 h-1.5 rounded-full bg-warning" aria-hidden="true"></span>
+                      <span class="font-label text-label-md text-on-surface" data-i18n="p3Title">Generate opening title &amp; zoom</span>
+                    </div>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-0.5">T1 · Slow 6% push-in on dusk shot</p>
+                  </div>
+                  <span class="px-2 py-0.5 rounded-full bg-warning/15 text-warning font-label text-label-sm shrink-0" data-i18n="stWait">Awaiting Approval</span>
+                </div>
+                <div class="flex items-center gap-2 pt-1">
+                  <button type="button" class="px-2.5 py-1 rounded bg-primary text-on-primary font-label text-label-sm hover:bg-electric-violet cursor-pointer" data-i18n="stepApprove">Approve Step</button>
+                  <button type="button" class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface font-label text-label-sm hover:bg-outline-variant cursor-pointer" data-i18n="stepEdit">Edit Instruction</button>
+                </div>
+              </div>
+
+              <!-- Pending Step -->
+              <div class="p-2.5 rounded bg-surface-container-low border border-outline-variant flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant" aria-hidden="true"></span>
+                    <span class="font-label text-label-md text-on-surface" data-i18n="p4Title">Add ambient sound design &amp; export</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-0.5">A1 · Koto stem + 4K master</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-sm shrink-0" data-i18n="stPend">Pending</span>
+              </div>
+            </div>
+
+            <!-- Plan-Level Controls -->
+            <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <button type="button" class="flex-1 py-2 rounded bg-primary text-on-primary hover:bg-electric-violet font-label text-label-md transition-colors duration-state-change cursor-pointer" data-i18n="btnApprovePlan">Approve Plan</button>
+              <button type="button" class="px-gutter-md py-2 rounded bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-container-high font-label text-label-md transition-colors duration-state-change cursor-pointer" data-i18n="btnModifyPlan">Modify Plan</button>
+              <button type="button" class="px-gutter-sm py-2 rounded text-on-surface-variant hover:text-error font-label text-label-md transition-colors duration-state-change cursor-pointer" data-i18n="btnReject">Reject</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom: Voice-First & Text Command Input -->
+        <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+          <!-- Voice Activity Indicator (Interactive Simulation) -->
+          <div id="studio-voice-panel" hidden class="p-gutter-sm rounded-md bg-primary-container/60 border border-tertiary/50 flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-tertiary">
+                <span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+                <span data-i18n="voiceState">Listening &amp; Transcribing...</span>
+              </span>
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="toggleStudioVoice(true)" class="font-label text-label-sm text-success hover:underline cursor-pointer" data-i18n="voiceConfirm">Confirm</button>
+                <button type="button" onclick="toggleStudioVoice(false)" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface cursor-pointer" data-i18n="voiceCancel">Cancel</button>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-on-surface" data-i18n="voiceSample">&#34;Make the opening scene more dramatic and add a cinematic zoom effect.&#34;</p>
+          </div>
+
+          <div class="flex items-center gap-gutter-xs bg-surface border border-outline-variant focus-within:border-secondary rounded-md p-1.5">
+            <button type="button" aria-label="Attach file" class="w-8 h-8 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">attach_file</span>
+            </button>
+            <input type="text" id="agent-input" placeholder="Tell VYRO what to adjust..." class="flex-1 bg-transparent border-0 text-on-surface placeholder-on-surface-variant font-body text-body-md focus:ring-0 focus:outline-none px-1">
+            <button type="button" onclick="toggleStudioVoice()" aria-label="Voice command" class="w-8 h-8 rounded bg-surface-container text-tertiary hover:bg-primary-container flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">mic</span>
+            </button>
+            <button type="button" aria-label="Send command" class="w-8 h-8 rounded bg-primary text-on-primary hover:bg-electric-violet flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_upward</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const i18n = {
+      en: {
+        projName: "Kyoto Autumn Reel",
+        saved: "Saved",
+        modeAuto: "AI Autopilot",
+        modeCo: "AI Co-Pilot",
+        btnPreview: "Preview",
+        btnExport: "Export",
+        assetsHeader: "Project Assets",
+        catVideos: "Videos",
+        catImages: "Images",
+        catAudio: "Audio",
+        catGen: "Generated",
+        catEffects: "Effects",
+        catText: "Text & Titles",
+        btnCompare: "Before / After",
+        timelineLabel: "Timeline",
+        agentTitle: "VYRO Creative Agent",
+        agentCoDesc: "Co-Pilot Mode · Step-by-step approval",
+        agentAutoDesc: "Autopilot Mode · Automated workflow",
+        agentStatus: "Awaiting Approval",
+        userMsg: "Turn this footage into a cinematic 30-second travel video.",
+        agentMsg: "I've analyzed your creative direction and prepared an editing workflow.",
+        planTitle: "Proposed Editing Plan",
+        p1Title: "Select strongest footage",
+        p2Title: "Apply cinematic color grading",
+        p3Title: "Generate opening title & zoom",
+        p4Title: "Add ambient sound design & export",
+        stDone: "Completed",
+        stWait: "Awaiting Approval",
+        stPend: "Pending",
+        stepApprove: "Approve Step",
+        stepEdit: "Edit Instruction",
+        btnApprovePlan: "Approve Plan",
+        btnModifyPlan: "Modify Plan",
+        btnReject: "Reject",
+        voiceState: "Listening & Transcribing...",
+        voiceConfirm: "Confirm",
+        voiceCancel: "Cancel",
+        voiceSample: "\"Make the opening scene more dramatic and add a cinematic zoom effect.\""
+      },
+      fa: {
+        projName: "ریلز پاییز کیوتو",
+        saved: "ذخیره شد",
+        modeAuto: "اتوپایلوت هوشمند",
+        modeCo: "هم‌خلبان هوشمند",
+        btnPreview: "پیش‌نمایش",
+        btnExport: "خروجی",
+        assetsHeader: "فایل‌های پروژه",
+        catVideos: "ویدیوها",
+        catImages: "تصاویر",
+        catAudio: "صدا",
+        catGen: "تولیدشده",
+        catEffects: "افکت‌ها",
+        catText: "متن و عنوان",
+        btnCompare: "مقایسه قبل و بعد",
+        timelineLabel: "تایم‌لاین",
+        agentTitle: "دستیار خلاق ویرو",
+        agentCoDesc: "حالت هم‌خلبان · تایید مرحله‌به‌مرحله",
+        agentAutoDesc: "حالت اتوپایلوت · اجرای خودکار",
+        agentStatus: "در انتظار تایید",
+        userMsg: "این تصاویر را به یک ویدیوی سفر سینمایی ۳۰ ثانیه‌ای تبدیل کن.",
+        agentMsg: "مسیر خلاقانه شما تحلیل شد و برنامه تدوین زیر آماده است.",
+        planTitle: "برنامه تدوین پیشنهادی",
+        p1Title: "انتخاب بهترین نماها",
+        p2Title: "اعمال اصلاح رنگ سینمایی",
+        p3Title: "ساخت عنوان آغازین و زوم سینمایی",
+        p4Title: "افزودن طراحی صدا و آماده‌سازی خروجی",
+        stDone: "تکمیل شد",
+        stWait: "در انتظار تایید",
+        stPend: "در صف انتظار",
+        stepApprove: "تایید مرحله",
+        stepEdit: "ویرایش دستور",
+        btnApprovePlan: "تایید برنامه",
+        btnModifyPlan: "اصلاح برنامه",
+        btnReject: "رد کردن",
+        voiceState: "در حال شنیدن و تبدیل به متن...",
+        voiceConfirm: "تایید",
+        voiceCancel: "لغو",
+        voiceSample: "«صحنه آغازین را دراماتیک‌تر کن و افکت زوم سینمایی اضافه کن.»"
+      }
+    };
+
+    let currentMode = 'copilot';
+    function setMode(mode) {
+      currentMode = mode;
+      const autoBtn = document.getElementById('mode-autopilot');
+      const coBtn = document.getElementById('mode-copilot');
+      const desc = document.getElementById('agent-mode-desc');
+      const lang = document.documentElement.lang || 'en';
+      if (mode === 'autopilot') {
+        autoBtn.className = 'px-gutter-md py-1 rounded-sm font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change cursor-pointer';
+        coBtn.className = 'px-gutter-md py-1 rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer';
+        desc.textContent = i18n[lang].agentAutoDesc;
+      } else {
+        coBtn.className = 'px-gutter-md py-1 rounded-sm font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change cursor-pointer';
+        autoBtn.className = 'px-gutter-md py-1 rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer';
+        desc.textContent = i18n[lang].agentCoDesc;
+      }
+    }
+
+    function toggleBeforeAfter() {
+      const line = document.getElementById('ba-line');
+      if (line.hasAttribute('hidden')) line.removeAttribute('hidden');
+      else line.setAttribute('hidden', '');
+    }
+
+    function toggleStudioVoice(confirm) {
+      const panel = document.getElementById('studio-voice-panel');
+      const input = document.getElementById('agent-input');
+      if (confirm === true) {
+        input.value = document.documentElement.lang === 'fa'
+          ? "صحنه آغازین را دراماتیک‌تر کن و افکت زوم سینمایی اضافه کن."
+          : "Make the opening scene more dramatic and add a cinematic zoom effect.";
+        panel.setAttribute('hidden', '');
+      } else if (confirm === false) {
+        panel.setAttribute('hidden', '');
+      } else {
+        if (panel.hasAttribute('hidden')) panel.removeAttribute('hidden');
+        else panel.setAttribute('hidden', '');
+      }
+    }
+
+    function setLang(lang) {
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'fa' ? 'rtl' : 'ltr';
+      document.getElementById('lang-en').className = lang === 'en'
+        ? 'px-2 py-0.5 rounded-sm font-label text-label-sm bg-primary text-on-primary cursor-pointer'
+        : 'px-2 py-0.5 rounded-sm font-label text-label-sm text-on-surface-variant cursor-pointer';
+      document.getElementById('lang-fa').className = lang === 'fa'
+        ? 'px-2 py-0.5 rounded-sm font-label text-label-sm bg-primary text-on-primary cursor-pointer'
+        : 'px-2 py-0.5 rounded-sm font-label text-label-sm text-on-surface-variant cursor-pointer';
+      document.getElementById('agent-input').placeholder = lang === 'fa'
+        ? "به ویرو بگویید چه تغییری ایجاد کند..."
+        : "Tell VYRO what to adjust...";
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang][key]) el.textContent = i18n[lang][key];
+      });
+      setMode(currentMode);
+    }
+  </script>
+
+
+</body></html>

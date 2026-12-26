@@ -1,0 +1,642 @@
+<!DOCTYPE html><html lang="en" dir="ltr" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VYRO | AI Creative Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="04fa411c37b6feba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'almost-black': '#09090D',
+        'deep-charcoal': '#15151D',
+        'purple-gray': '#20202C',
+        'electric-violet': '#8955FF',
+        'neon-purple': '#BB75FF',
+        'cyan-accent': '#62D9FF',
+        'main-text': '#F5F4FA',
+        'muted-gray': '#A4A2B2',
+        'surface': '#09090D',
+        'surface-container-low': '#15151D',
+        'surface-container': '#20202C',
+        'surface-container-high': '#2A2A38',
+        'on-surface': '#F5F4FA',
+        'on-surface-variant': '#A4A2B2',
+        'primary': '#6E34E3',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#23005C',
+        'on-primary-container': '#E9DDFF',
+        'secondary': '#BB75FF',
+        'on-secondary': '#2C0050',
+        'tertiary': '#62D9FF',
+        'on-tertiary': '#001F28',
+        'outline': '#46464F',
+        'outline-variant': '#2B2B38',
+        'success': '#11C28A',
+        'on-success': '#002114',
+        'warning': '#F9BD22',
+        'on-warning': '#261A00',
+        'error': '#FF5449',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Schibsted Grotesk"', 'sans-serif'],
+        'headline': ['"Schibsted Grotesk"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body, html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] p, html[dir="rtl"] span, html[dir="rtl"] a, html[dir="rtl"] button {
+      font-family: 'Vazirmatn', sans-serif !important;
+    }
+    @keyframes subtlePulse {
+      0%, 100% { opacity: 0.35; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.04); }
+    }
+    .ambient-orb { animation: subtlePulse 9s ease-in-out infinite; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col relative overflow-x-hidden">
+    <!-- Subtle atmospheric lighting -->
+    <div class="pointer-events-none fixed inset-0 overflow-hidden z-0" aria-hidden="true">
+      <div class="ambient-orb absolute -top-40 left-1/2 -translate-x-1/2 w-[820px] h-[420px] rounded-full bg-primary/15 blur-3xl"></div>
+      <div class="absolute top-1/3 -right-40 w-[460px] h-[460px] rounded-full bg-tertiary/10 blur-3xl"></div>
+    </div>
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-surface/85 backdrop-blur-md border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-sm group">
+          <!-- Custom Geometric VYRO Logo -->
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="shrink-0">
+            <rect width="32" height="32" rx="8" fill="#15151D"></rect>
+            <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" stroke="#2B2B38"></rect>
+            <path d="M8 9.5L16 23.5L24 9.5" stroke="#8955FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M12.5 9.5L16 15.8L19.5 9.5" stroke="#62D9FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex items-baseline gap-1.5">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface tracking-tight">VYRO</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant hidden sm:inline" data-i18n="brandSub">Creative Studio</span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary">
+          <a href="#capabilities" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-i18n="navCap">Capabilities</a>
+          <a href="#workflow" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-i18n="navHow">How It Works</a>
+          <a href="#gallery" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-i18n="navShowcase">Showcase</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Bilingual EN / FA Switcher -->
+          <div class="inline-flex items-center p-0.5 rounded bg-surface-container-low border border-outline-variant" role="group" aria-label="Language">
+            <button type="button" onclick="setLang(&#39;en&#39;)" id="lang-en" class="px-2.5 py-1 rounded-sm font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change cursor-pointer">EN</button>
+            <button type="button" onclick="setLang(&#39;fa&#39;)" id="lang-fa" class="px-2.5 py-1 rounded-sm font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer">فارسی</button>
+          </div>
+
+          <a href="../dashboard/Dashboard.html" class="hidden sm:inline-flex items-center px-gutter-md py-gutter-sm rounded bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-container-high transition-colors duration-state-change font-label text-label-lg" data-i18n="navDashboard">
+            Open App
+          </a>
+          <a href="../creative-studio/CreativeStudio.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary text-on-primary hover:bg-electric-violet transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaStart">Start Creating</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="relative z-10 flex-1">
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-lg pt-section pb-section">
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-surface-container-low border border-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-tertiary" aria-hidden="true"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant" data-i18n="heroBadge">Tell VYRO what you imagine. Shape it together.</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-i18n="heroTitle">
+            Create Beyond Imagination.
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty" data-i18n="heroSub">
+            Turn your ideas into professional videos, motion graphics, and cinematic experiences using the power of intelligent creativity.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+            <a href="../creative-studio/CreativeStudio.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded bg-primary text-on-primary hover:bg-electric-violet transition-colors duration-state-change shadow-lg shadow-primary/20">
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaStart">Start Creating</span>
+            </a>
+            <a href="../dashboard/Dashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-container-high hover:border-outline transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-lg text-secondary" aria-hidden="true">play_circle</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaExplore">Explore the Studio</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cinematic Hero Studio Frame -->
+        <div class="mt-section rounded-xl bg-surface-container-low border border-outline-variant p-gutter-sm shadow-2xl">
+          <div class="relative rounded-lg overflow-hidden bg-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkaeLJCr5LKlxVo7cUNdwMR3qn-HJ4hpS-T4tHwEMaUDsAL79cO_MpBmvVTQ-eKrW0RkJZ5n7n1f9WFnGNRhruj61HCwNi-Fk2u5tQ4aXMbqBUJp62005gToepfMbZR__lnqdZey1gh9NRwtmiqR5liu_OTd54HHXNa2V0tjKoMEpvvim5gDFFFj_Vgekp9OxQQBbmMblYBVBl_i4y7hc2lNEMF_SrscY47xkyueomjkdNU6gt6s1uPI5e" alt="VYRO AI Creative Studio environment" class="w-full h-[460px] object-cover" data-stitch-original-src="fdeece9d0310f760===../../images/hero_studio_visual.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"></div>
+
+            <!-- Floating Studio Command Preview Overlay -->
+            <div class="absolute bottom-gutter-lg inset-x-gutter-lg flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+              <div class="bg-surface-container-low/90 backdrop-blur-md border border-outline-variant rounded-md p-gutter-md max-w-xl flex items-center gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-primary-container border border-secondary/40 flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-secondary text-xl" aria-hidden="true">graphic_eq</span>
+                </div>
+                <div class="min-w-0">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-tertiary block" data-i18n="heroPromptLabel">Voice &amp; Text Direction Active</span>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface" data-i18n="heroPromptText">&#34;Turn this footage into a cinematic 30-second travel video with warm film grading.&#34;</p>
+                </div>
+              </div>
+
+              <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-surface-container-low/90 backdrop-blur-md border border-outline-variant">
+                <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">4K · 60fps · HDR10</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Showcase (8 Capabilities) -->
+      <section id="capabilities" class="max-w-7xl mx-auto px-gutter-lg py-section border-t border-outline-variant">
+        <div class="max-w-2xl mb-gutter-xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary block mb-gutter-xs" data-i18n="capEyebrow">Intelligent Production Suite</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-i18n="capTitle">
+            Your vision. Your words. Your masterpiece.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- 1. AI Video Editing -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined" aria-hidden="true">movie_edit</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-i18n="feat1Title">AI Video Editing</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="feat1Desc">Selects strongest takes, paces cuts to rhythm, and structures sequences from natural language.</p>
+            </div>
+          </article>
+
+          <!-- 2. Motion Graphics -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-tertiary">
+              <span class="material-symbols-outlined" aria-hidden="true">animation</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-i18n="feat2Title">Motion Graphics</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="feat2Desc">Generates kinetic titles, lower thirds, and vector motion overlays synced to your narrative.</p>
+            </div>
+          </article>
+
+          <!-- 3. Cinematic Color Grading -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined" aria-hidden="true">palette</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-i18n="feat3Title">Cinematic Color Grading</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="feat3Desc">Balances exposure, preserves natural skin tones, and applies filmic LUT curves automatically.</p>
+            </div>
+          </article>
+
+          <!-- 4. AI Animation -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-tertiary">
+              <span class="material-symbols-outlined" aria-hidden="true">3d_rotation</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-i18n="feat4Title">AI Animation</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="feat4Desc">Brings still frames, product renders, and camera moves to life with smooth keyframe interpolation.</p>
+            </div>
+          </article>
+
+          <!-- 5. Audio & Sound Design -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-tertiary">
+              <span class="material-symbols-outlined" aria-hidden="true">spatial_audio_off</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-i18n="feat5Title">Audio &amp; Sound Design</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="feat5Desc">Scores ambient music, cleans dialogue, and layers subtle foley risers around every cut.</p>
+            </div>
+          </article>
+
+          <!-- 6. Visual Effects -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined" aria-hidden="true">blur_on</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-i18n="feat6Title">Visual Effects</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="feat6Desc">Applies depth-of-field, atmospheric haze, object removal, and optical light leaks cleanly.</p>
+            </div>
+          </article>
+
+          <!-- 7. Automated Video Production -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined" aria-hidden="true">smart_toy</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-i18n="feat7Title">Automated Production</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="feat7Desc">Switch to Autopilot to let VYRO plan, assemble, grade, and prepare multi-format exports.</p>
+            </div>
+          </article>
+
+          <!-- 8. Voice-Controlled Editing -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center text-tertiary">
+              <span class="material-symbols-outlined" aria-hidden="true">mic</span>
+            </div>
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-i18n="feat8Title">Voice-Controlled Editing</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="feat8Desc">Direct scenes aloud in English or Persian while VYRO translates intent into timeline edits.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- How It Works (3-step experience) -->
+      <section id="workflow" class="max-w-7xl mx-auto px-gutter-lg py-section border-t border-outline-variant">
+        <div class="max-w-2xl mb-gutter-xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-tertiary block mb-gutter-xs" data-i18n="howEyebrow">How It Works</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-i18n="howTitle">
+            From spoken idea to cinema master in three steps.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">STEP 01</span>
+              <span class="material-symbols-outlined text-secondary" aria-hidden="true">record_voice_over</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface" data-i18n="step1Title">Describe your vision.</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="step1Desc">Type or speak your creative direction, attach raw footage, and set your mood or pacing.</p>
+          </div>
+
+          <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-tertiary">STEP 02</span>
+              <span class="material-symbols-outlined text-tertiary" aria-hidden="true">schema</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface" data-i18n="step2Title">Let VYRO prepare your workflow.</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="step2Desc">VYRO analyzes every clip, proposes a structured editing plan, and builds your multi-track timeline.</p>
+          </div>
+
+          <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-success">STEP 03</span>
+              <span class="material-symbols-outlined text-success" aria-hidden="true">verified</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface" data-i18n="step3Title">Review, refine, and export.</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-i18n="step3Desc">Approve individual steps in Co-Pilot mode, compare versions side by side, and export in 4K.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Showcase Gallery -->
+      <section id="gallery" class="max-w-7xl mx-auto px-gutter-lg py-section border-t border-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary block mb-gutter-xs" data-i18n="galEyebrow">Showcase Gallery</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-i18n="galTitle">
+              Crafted with VYRO Creative Studio.
+            </h2>
+          </div>
+          <a href="../project-preview/ProjectPreview.html" class="font-label text-label-lg text-tertiary hover:underline inline-flex items-center gap-1" data-i18n="galLink">
+            <span>Inspect Sample Preview</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Commercial -->
+          <a href="../project-preview/ProjectPreview.html" class="group bg-surface-container-low border border-outline-variant hover:border-secondary rounded-md overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCI_wpj4Dk8KMFucvy66lyBWwjOfd4-aXSEJkb4kdMnwFxoz8EphqtjYw-NKBhOnhWrRLl7tgkkXuxSx-vk6dru-tHZJj0gV7LHa63f3_LgAjawGXhpaeifVkMDdm66ae8hDIRcA5yzSt3ZF2kN2bl46wR6PST0j-IO_DtdbgGBb-U1cl-NGKocO0vCzVmDVucm38-36k7HW35cIiRZe96-PN9pMwD7d1G0FHfMKRsr9v2DPEuG6EWfK7u48iQcwaH0P-w" alt="Commercial Advertisement" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="4ec1f1c87823cea2===../../images/project_aurora_commercial.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/85 backdrop-blur-sm font-label text-label-sm text-on-surface border border-outline-variant" data-i18n="galCat1">Commercial Advertisement</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Aurora EV Launch Spot</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">00:45 · AI Autopilot + Color Grade</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">play_arrow</span>
+            </div>
+          </a>
+
+          <!-- Travel -->
+          <a href="../project-preview/ProjectPreview.html" class="group bg-surface-container-low border border-outline-variant hover:border-secondary rounded-md overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgkSRpN3zoGPa4CovR7NImRCDGMuu8tFmkZNDGe4rTI_tBPWOQeviG3QwccpwhcaKLmIfyWhFh3IwD-DQToCzsgqoFhe2GoMGSgd2YYCBHgr5WC7nQx6rzoa9lUIYzG-bb2bXjw_yqdibOEUdgMLaY0ZgMDmW3ezkqYi-7f7Q7EfIQc1-vRZDzIMlN2QCieAgzcXlecWa7HMw8m-yKssB-mkHhj_Kfrsv8a25uz9J3p2p4cxK7gCdSHE0DOrB1" alt="Cinematic Travel Video" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="3dc93c83dc6a2391===../../images/project_kyoto_travel.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/85 backdrop-blur-sm font-label text-label-sm text-on-surface border border-outline-variant" data-i18n="galCat2">Cinematic Travel</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Kyoto Autumn Twilight</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">00:30 · Voice-Directed Sequence</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">play_arrow</span>
+            </div>
+          </a>
+
+          <!-- Product Animation -->
+          <a href="../project-preview/ProjectPreview.html" class="group bg-surface-container-low border border-outline-variant hover:border-secondary rounded-md overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDua-euP-CqiWF4veTlPUsJL29LYnJl6bD-YbPmkCqjJP90m4sgXwWJ1vm06CHscS1XIwb7lg_oGVwmINkMTY48Dpanq00Ff_Gs7D99KUlBu8RASBjTuCmwlhCSyXSQNpEIv5dkcGEyA2Bzc_IRGIcFxPUnRy1PvC7cMMcwQ3jIGZ86fiZQqINiYMczgzDG-JK3flxh9dlK82WnvAYXpkL51qvbqFGnojMImYTzsjPuubQusr544DmJBRNPLqYS6-G3" alt="Product Animation" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="9f02e78285cb26bd===../../images/project_kinetic_product.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/85 backdrop-blur-sm font-label text-label-sm text-on-surface border border-outline-variant" data-i18n="galCat3">Product Animation</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Aether Studio Headphones</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">00:20 · Motion Graphics + SFX</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">play_arrow</span>
+            </div>
+          </a>
+
+          <!-- Short Film -->
+          <a href="../project-preview/ProjectPreview.html" class="group bg-surface-container-low border border-outline-variant hover:border-secondary rounded-md overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7nv_w9QyaDGzSVsA-SYRyarHE1H6G9s5vkWNgjO9H7yj-JhpTWSl-iH31ni1wb_WQp7TpLmP2TE6goK43crJvxxulGoOWEMXNIqbXmW1HqFCXRhnwfeOixWksA1nGR5DCwl_d5wN-AWDGyyCfg-eynfxD90s9heUP26XLNvvsQT2DEGBL1kyr9qF0COm_c-OU6BM238-xLQLCkZ5hveWlgiNtXhNwMQ8WQTH4-nb5QHZygHEmvOjXqhCDWI8ds12HJg" alt="Short Film" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="2da01ed83eed220a===../../images/project_desert_shortfilm.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/85 backdrop-blur-sm font-label text-label-sm text-on-surface border border-outline-variant" data-i18n="galCat4">Short Film</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Echoes of the Canyon</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">03:12 · 2.39:1 Anamorphic Grade</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">play_arrow</span>
+            </div>
+          </a>
+
+          <!-- Motion Graphics -->
+          <a href="../project-preview/ProjectPreview.html" class="group bg-surface-container-low border border-outline-variant hover:border-secondary rounded-md overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkaeLJCr5LKlxVo7cUNdwMR3qn-HJ4hpS-T4tHwEMaUDsAL79cO_MpBmvVTQ-eKrW0RkJZ5n7n1f9WFnGNRhruj61HCwNi-Fk2u5tQ4aXMbqBUJp62005gToepfMbZR__lnqdZey1gh9NRwtmiqR5liu_OTd54HHXNa2V0tjKoMEpvvim5gDFFFj_Vgekp9OxQQBbmMblYBVBl_i4y7hc2lNEMF_SrscY47xkyueomjkdNU6gt6s1uPI5e" alt="Motion Graphics" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="fdeece9d0310f760===../../images/hero_studio_visual.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/85 backdrop-blur-sm font-label text-label-sm text-on-surface border border-outline-variant" data-i18n="galCat5">Motion Graphics</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Solstice Keynote Opener</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">01:05 · Kinetic Typography</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">play_arrow</span>
+            </div>
+          </a>
+
+          <!-- Social Media Content -->
+          <a href="../project-preview/ProjectPreview.html" class="group bg-surface-container-low border border-outline-variant hover:border-secondary rounded-md overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgkSRpN3zoGPa4CovR7NImRCDGMuu8tFmkZNDGe4rTI_tBPWOQeviG3QwccpwhcaKLmIfyWhFh3IwD-DQToCzsgqoFhe2GoMGSgd2YYCBHgr5WC7nQx6rzoa9lUIYzG-bb2bXjw_yqdibOEUdgMLaY0ZgMDmW3ezkqYi-7f7Q7EfIQc1-vRZDzIMlN2QCieAgzcXlecWa7HMw8m-yKssB-mkHhj_Kfrsv8a25uz9J3p2p4cxK7gCdSHE0DOrB1" alt="Social Media Content" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="3dc93c83dc6a2391===../../images/project_kyoto_travel.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/85 backdrop-blur-sm font-label text-label-sm text-on-surface border border-outline-variant" data-i18n="galCat6">Social Media Content</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Vertical Reel Series 04</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">00:15 · 9:16 Auto-Reframe</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary" aria-hidden="true">play_arrow</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="max-w-7xl mx-auto px-gutter-lg py-section">
+        <div class="rounded-xl bg-surface-container border border-outline-variant p-gutter-xl md:p-section text-center flex flex-col items-center gap-gutter-lg">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-i18n="finalTitle">
+            Your imagination deserves a studio.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-xl" data-i18n="finalSub">
+            Step into an AI-first production workspace where your words direct every cut, grade, and soundscape.
+          </p>
+          <a href="../dashboard/Dashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded bg-primary text-on-primary hover:bg-electric-violet transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="finalCta">Create Your First Project</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-low/50">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">VYRO</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Creative Studio · Prototype v1.0</span>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../dashboard/Dashboard.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-i18n="footDash">Dashboard</a>
+          <a href="../creative-studio/CreativeStudio.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-i18n="footStudio">Creative Studio</a>
+          <a href="../asset-library/AssetLibrary.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-i18n="footAssets">Asset Library</a>
+          <a href="../settings/Settings.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface" data-i18n="footSettings">Settings</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const i18n = {
+      en: {
+        brandSub: "Creative Studio",
+        navCap: "Capabilities",
+        navHow: "How It Works",
+        navShowcase: "Showcase",
+        navDashboard: "Open App",
+        ctaStart: "Start Creating",
+        ctaExplore: "Explore the Studio",
+        heroBadge: "Tell VYRO what you imagine. Shape it together.",
+        heroTitle: "Create Beyond Imagination.",
+        heroSub: "Turn your ideas into professional videos, motion graphics, and cinematic experiences using the power of intelligent creativity.",
+        heroPromptLabel: "Voice & Text Direction Active",
+        heroPromptText: "\"Turn this footage into a cinematic 30-second travel video with warm film grading.\"",
+        capEyebrow: "Intelligent Production Suite",
+        capTitle: "Your vision. Your words. Your masterpiece.",
+        feat1Title: "AI Video Editing",
+        feat1Desc: "Selects strongest takes, paces cuts to rhythm, and structures sequences from natural language.",
+        feat2Title: "Motion Graphics",
+        feat2Desc: "Generates kinetic titles, lower thirds, and vector motion overlays synced to your narrative.",
+        feat3Title: "Cinematic Color Grading",
+        feat3Desc: "Balances exposure, preserves natural skin tones, and applies filmic LUT curves automatically.",
+        feat4Title: "AI Animation",
+        feat4Desc: "Brings still frames, product renders, and camera moves to life with smooth keyframe interpolation.",
+        feat5Title: "Audio & Sound Design",
+        feat5Desc: "Scores ambient music, cleans dialogue, and layers subtle foley risers around every cut.",
+        feat6Title: "Visual Effects",
+        feat6Desc: "Applies depth-of-field, atmospheric haze, object removal, and optical light leaks cleanly.",
+        feat7Title: "Automated Production",
+        feat7Desc: "Switch to Autopilot to let VYRO plan, assemble, grade, and prepare multi-format exports.",
+        feat8Title: "Voice-Controlled Editing",
+        feat8Desc: "Direct scenes aloud in English or Persian while VYRO translates intent into timeline edits.",
+        howEyebrow: "How It Works",
+        howTitle: "From spoken idea to cinema master in three steps.",
+        step1Title: "Describe your vision.",
+        step1Desc: "Type or speak your creative direction, attach raw footage, and set your mood or pacing.",
+        step2Title: "Let VYRO prepare your workflow.",
+        step2Desc: "VYRO analyzes every clip, proposes a structured editing plan, and builds your multi-track timeline.",
+        step3Title: "Review, refine, and export.",
+        step3Desc: "Approve individual steps in Co-Pilot mode, compare versions side by side, and export in 4K.",
+        galEyebrow: "Showcase Gallery",
+        galTitle: "Crafted with VYRO Creative Studio.",
+        galLink: "Inspect Sample Preview",
+        galCat1: "Commercial Advertisement",
+        galCat2: "Cinematic Travel",
+        galCat3: "Product Animation",
+        galCat4: "Short Film",
+        galCat5: "Motion Graphics",
+        galCat6: "Social Media Content",
+        finalTitle: "Your imagination deserves a studio.",
+        finalSub: "Step into an AI-first production workspace where your words direct every cut, grade, and soundscape.",
+        finalCta: "Create Your First Project",
+        footDash: "Dashboard",
+        footStudio: "Creative Studio",
+        footAssets: "Asset Library",
+        footSettings: "Settings"
+      },
+      fa: {
+        brandSub: "استودیو خلاقیت",
+        navCap: "قابلیت‌ها",
+        navHow: "نحوه عملکرد",
+        navShowcase: "گالری آثار",
+        navDashboard: "ورود به برنامه",
+        ctaStart: "شروع خلق اثر",
+        ctaExplore: "کاوش در استودیو",
+        heroBadge: "تصورتان را به ویرو بگویید. با هم بسازید.",
+        heroTitle: "فراتر از تخیل خلق کنید.",
+        heroSub: "ایده‌های خود را با قدرت خلاقیت هوشمند به ویدیوهای حرفه‌ای، موشن‌گرافیک و تجربه‌های سینمایی تبدیل کنید.",
+        heroPromptLabel: "هدایت صوتی و متنی فعال است",
+        heroPromptText: "«این تصاویر را به یک ویدیوی سفر سینمایی ۳۰ ثانیه‌ای با اصلاح رنگ گرم تبدیل کن.»",
+        capEyebrow: "مجموعه تولید هوشمند",
+        capTitle: "دیدگاه شما. کلمات شما. شاهکار شما.",
+        feat1Title: "تدوین هوشمند ویدیو",
+        feat1Desc: "بهترین نماها را انتخاب می‌کند، برش‌ها را با ریتم هماهنگ کرده و سکانس را می‌سازد.",
+        feat2Title: "موشن‌گرافیک",
+        feat2Desc: "عناوین متحرک، زیرنویس‌های گرافیکی و لایه‌های برداری هماهنگ با داستان تولید می‌کند.",
+        feat3Title: "اصلاح رنگ سینمایی",
+        feat3Desc: "نوردهی و رنگ پوست را متعادل کرده و پروفایل‌های رنگی سینمایی را اعمال می‌کند.",
+        feat4Title: "انیمیشن هوش مصنوعی",
+        feat4Desc: "تصاویر ثابت و رندرهای محصول را با حرکت دوربین نرم و کی‌فریم‌های دقیق زنده می‌کند.",
+        feat5Title: "صداگذاری و طراحی صوتی",
+        feat5Desc: "موسیقی متن، پاک‌سازی دیالوگ و افکت‌های صوتی را در نقاط کلیدی برش اضافه می‌کند.",
+        feat6Title: "جلوه‌های ویژه",
+        feat6Desc: "عمق میدان، مه سینمایی، حذف اشیاء اضافه و افکت‌های نوری را با ظرافت اعمال می‌کند.",
+        feat7Title: "تولید خودکار ویدیو",
+        feat7Desc: "در حالت اتوپایلوت، ویرو از برنامه‌ریزی تا خروجی نهایی را به‌صورت یکپارچه انجام می‌دهد.",
+        feat8Title: "تدوین با فرمان صوتی",
+        feat8Desc: "با صدای خود به فارسی یا انگلیسی کارگردانی کنید تا ویرو تغییرات را روی تایم‌لاین پیاده کند.",
+        howEyebrow: "نحوه عملکرد",
+        howTitle: "از یک ایده گفتاری تا خروجی سینمایی در سه گام.",
+        step1Title: "دیدگاه خود را توصیف کنید.",
+        step1Desc: "مسیر خلاقانه خود را بنویسید یا بگویید و فایل‌های خام خود را پیوست کنید.",
+        step2Title: "بگذارید ویرو گردش‌کار را آماده کند.",
+        step2Desc: "ویرو تمام کلیپ‌ها را تحلیل کرده، برنامه تدوین پیشنهادی را ارائه می‌دهد و تایم‌لاین را می‌چیند.",
+        step3Title: "بازبینی، اصلاح و خروجی بگیرید.",
+        step3Desc: "مراحل را در حالت هم‌خلبان تایید کنید، نسخه‌ها را مقایسه کرده و با کیفیت 4K خروجی بگیرید.",
+        galEyebrow: "گالری آثار",
+        galTitle: "ساخته‌شده با استودیو خلاقیت ویرو.",
+        galLink: "مشاهده پیش‌نمایش نمونه",
+        galCat1: "تیزر تبلیغاتی",
+        galCat2: "سفر سینمایی",
+        galCat3: "انیمیشن محصول",
+        galCat4: "فیلم کوتاه",
+        galCat5: "موشن‌گرافیک",
+        galCat6: "محتوای شبکه‌های اجتماعی",
+        finalTitle: "تخیل شما شایسته یک استودیو است.",
+        finalSub: "وارد محیطی شوید که کلمات شما هر برش، اصلاح رنگ و طراحی صدا را کارگردانی می‌کند.",
+        finalCta: "اولین پروژه خود را بسازید",
+        footDash: "داشبورد",
+        footStudio: "استودیو خلاقیت",
+        footAssets: "کتابخانه فایل‌ها",
+        footSettings: "تنظیمات"
+      }
+    };
+
+    function setLang(lang) {
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'fa' ? 'rtl' : 'ltr';
+      document.getElementById('lang-en').className = lang === 'en'
+        ? 'px-2.5 py-1 rounded-sm font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change cursor-pointer'
+        : 'px-2.5 py-1 rounded-sm font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer';
+      document.getElementById('lang-fa').className = lang === 'fa'
+        ? 'px-2.5 py-1 rounded-sm font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change cursor-pointer'
+        : 'px-2.5 py-1 rounded-sm font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang][key]) el.textContent = i18n[lang][key];
+      });
+    }
+  </script>
+
+
+</body></html>
